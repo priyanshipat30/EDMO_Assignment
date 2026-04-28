@@ -1,0 +1,19 @@
+.badge {
+    padding: 0.4rem 0.8rem;
+    border-radius: 1rem;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hot {
+    background-color: #c23934;
+}
+
+.warm {
+    background-color: #ff9a3c;
+}
+
+.cold {
+    background-color: #1b6ec2;
+}

@@ -1,0 +1,40 @@
+<template>
+    <lightning-card title="Enrollment Readiness Score" icon-name="standard:scorecard">
+
+        <template if:true={scoreData}>
+            <div class="slds-p-around_medium">
+
+                <span class={badgeClass}>
+                    {scoreData.priority}
+                </span>
+
+                <p class="slds-m-top_small">
+                    <strong>Score:</strong> {scoreData.score}
+                </p>
+
+                <p>
+                    <strong>Recommended Action:</strong> {scoreData.recommendedAction}
+                </p>
+
+                <p>
+                    <strong>Source:</strong> {scoreData.sourceSystem}
+                </p>
+
+                <p>
+                    <strong>Scored At:</strong>
+                    <lightning-formatted-date-time value={scoreData.scoredAt} year="numeric" month="short" day="2-digit"
+                        hour="2-digit" minute="2-digit">
+                    </lightning-formatted-date-time>
+                </p>
+
+            </div>
+        </template>
+
+        <template if:false={scoreData}>
+            <div class="slds-p-around_medium slds-align_absolute-center">
+                <p>No enrollment score available yet.</p>
+            </div>
+        </template>
+
+    </lightning-card>
+</template>
